@@ -1,0 +1,1262 @@
+[
+  {
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Flatten Deeply Nested Array",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/flatten-deeply-nested-array/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Join Two Arrays by ID",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/join-two-arrays-by-id/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Memoize",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/memoize/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Curry",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/curry/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Debounce",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/debounce/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Throttle",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/throttle/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Sleep",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/sleep/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Counter II",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/counter-ii/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Array Reduce Transformation",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/array-reduce-transformation/",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 11",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 12",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 13",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 14",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 15",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 16",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 17",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 18",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 19",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 20",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 21",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 22",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 23",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 24",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 25",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 26",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 27",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 28",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 29",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 30",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 31",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 32",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 33",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 34",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 35",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 36",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 37",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 38",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 39",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 40",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 41",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 42",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 43",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 44",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 45",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 46",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 47",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 48",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 49",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 50",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 51",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 52",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 53",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 54",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 55",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 56",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 57",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 58",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 59",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Frontend Skill Challenge 60",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=JavaScript",
+    "role": "Frontend"
+  },
+  {
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "role": "Backend"
+  },
+  {
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "role": "Backend"
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "role": "Backend"
+  },
+  {
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "role": "Backend"
+  },
+  {
+    "title": "3Sum",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/3sum/",
+    "role": "Backend"
+  },
+  {
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+    "role": "Backend"
+  },
+  {
+    "title": "Reverse Integer",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/reverse-integer/",
+    "role": "Backend"
+  },
+  {
+    "title": "Palindrome Number",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/palindrome-number/",
+    "role": "Backend"
+  },
+  {
+    "title": "Common Elements in Three Sorted Arrays",
+    "difficulty": "Easy",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/problems/common-elements1132/1",
+    "role": "Backend"
+  },
+  {
+    "title": "Max Sum Subarray of size K",
+    "difficulty": "Easy",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 11",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 12",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 13",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 14",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 15",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 16",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 17",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 18",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 19",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 20",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 21",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 22",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 23",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 24",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 25",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 26",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 27",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 28",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 29",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 30",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 31",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 32",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 33",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 34",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 35",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 36",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 37",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 38",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 39",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 40",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 41",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 42",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 43",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 44",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 45",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 46",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 47",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 48",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 49",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 50",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 51",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 52",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 53",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 54",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 55",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 56",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 57",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 58",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 59",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Backend Logic Challenge 60",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problemset/all/",
+    "role": "Backend"
+  },
+  {
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/group-anagrams/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/product-of-array-except-self/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Valid Sudoku",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/valid-sudoku/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/trapping-rain-water/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Search a 2D Matrix",
+    "difficulty": "Medium",
+    "platform": "LeetCode",
+    "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 11",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 12",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 13",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 14",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 15",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 16",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 17",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 18",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 19",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 20",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 21",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 22",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 23",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 24",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 25",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 26",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 27",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 28",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 29",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 30",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 31",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 32",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 33",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 34",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 35",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 36",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 37",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 38",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 39",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 40",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 41",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 42",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 43",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 44",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 45",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 46",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 47",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 48",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 49",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 50",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 51",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 52",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 53",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 54",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 55",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 56",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 57",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 58",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 59",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  },
+  {
+    "title": "Full Stack Arch Challenge 60",
+    "difficulty": "Medium",
+    "platform": "GFG",
+    "url": "https://www.geeksforgeeks.org/explore?page=1&category[]=Data%20Structures",
+    "role": "Full Stack"
+  }
+]
